@@ -1,0 +1,84 @@
+body{
+    background-image: linear-gradient(to right,rgb(150, 3, 96),
+     rgb(142, 17, 96) , rgba(72, 6, 72, 0.948),rgb(99, 8, 93)
+     ,rgb(51, 10, 139));
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 710;
+}
+.navbar{
+    display: flex;
+    margin-left: 70px;
+  margin-top: 50px;
+  cursor: pointer;
+}
+#logo{
+    color: rgb(219, 197, 197);
+    margin-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#button{
+    background-color: white;
+    border-radius: 15px;
+    color: rgb(165, 25, 165);
+    font-family: 'Courier New', Courier, monospace;
+}
+ul{
+    display: flex;
+    list-style: none;
+    margin-left: 600px;
+    color: white;
+    text-transform: lowercase;
+    }
+p{
+    text-indent: 10px;
+    text-align: right;
+    margin-right: 180px;
+}
+li{
+    padding: 30px;
+
+}
+
+.container2{
+    margin-left: 1000px;
+    color: white;
+    
+}
+#art{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 60px;
+    margin-left: 200px;
+    margin-bottom: -5PX;
+    
+}
+hr{
+    text-decoration: underline;
+    margin-left: 70px;
+}
+#studio{
+    font-family: "Alumni Sans Pinstripe", sans-serif;
+    margin-left: 70px;
+    letter-spacing: 30px;
+    margin-bottom: 5PX;
+    font-size: 50px;
+}
+img{
+    margin-top: -500px;
+    width: 800px;
+    
+}
+#p{
+    color: azure;
+}
+#start{
+    background-color: rgba(149, 6, 149, 0.889);
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    border: 2px rgb(149, 6, 149,0.889) solid;
+    border-radius: 5px;
+    margin-left: 150px;
+    padding: 20px;
+    }
